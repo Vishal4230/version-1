@@ -1,0 +1,13 @@
+{
+  "name": "loan-management-workspace",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=loan-app",
+    "build": "npm run build --workspace=loan-app",
+    "preview": "npm run preview --workspace=loan-app",
+    "lint": "npm run lint --workspace=loan-app"
+  }
+}
